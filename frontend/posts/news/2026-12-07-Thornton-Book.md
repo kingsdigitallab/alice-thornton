@@ -5,7 +5,7 @@ status: draft
 authors:
   - cbeattie
 tags:
-  - 
+  - publications
 
 ---
 We are delighted to share the news that the collection of essays, *Alice Thornton’s Books:
