@@ -27,6 +27,8 @@ Chapter 5, ['Time, Space and Embodied Memory in Alice Thornton's Books'](https:/
 
 Chapter 6, ['Providence's Poems: Alice Thornton's Dream Texts and Interpretation'](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003690689-10/providence-poems-sue-wiseman), by Sue Wiseman investigates the significance of dreams and portents in Thornton's Books. It asks how she used dreams to make claims about her world, what they imply about providential thought and how they are used in terms of self-justification. 
 
+![A photograph of the book]({{"/assets/img/posts/Cover.jpg" | url}} "Cover of *Alice Thornton's Books*"){.media-right} 
+
 Chapter 7, ['Health, Illness and Medicine in Alice Thornton's Books'](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003690689-11/health-illness-medicine-alice-thornton-books-joanne-edge), by Joanne Edge argues that the high number of medical events in Thornton's Books is partly explained by her focus on providence. God was the ultimate cause of everything that happened on earth, including illness and recovery.
 
 Chapter 8, ['Alice Thornton's Familial Letters'](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003690689-13/alice-thornton-familial-letters-julie-eckerle), by Julie Eckerle focuses on Thornton's extant letters and her epistolary persona. It argues that she presents herself in her letters as a family protector, consistent with her autobiographical identity as it appears in her Books.
@@ -40,8 +42,6 @@ Chapter 11, ['Alice Thornton's Treescapes'](https://www.taylorfrancis.com/chapte
 Chapter 12, ['Alice Thornton and the Irish Rebellion of 1641'](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003690689-19/alice-thornton-irish-rebellion-1641-naomi-mcareavey), by Naomi McAreavey provides new Irish literary, religious and cultural contexts for understanding Thornton's work, highlighting how her writing was influenced as much by reading as shared experiences of the English Protestant community in Ireland. 
 
 Chapter 13, ['Climate and Colonization in Alice Thornton's Books'](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003690689-20/climate-colonization-alice-thornton-books-patricia-phillippy), by Patricia Phillippy sets Thornton's Books in a global context by considering the involvement of people in her sphere with American colonization. It deploys current ideas that locate the conditions for a premodern Anthropocene in the seventeenth century.
-
-![A photograph of the book]({{"/assets/img/posts/Cover.jpg" | url}} "Cover of *Alice Thornton's Books*"){.media-right} 
 
 Our collection ends with an [Afterword](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003690689-21/afterword-elaine-hobby) by Elaine Hobby which discusses some key strengths of the collection, makes connections between Thornton and her direct contemporary, Aphra Behn, and reflects on the importance of scholarly editing.
 
