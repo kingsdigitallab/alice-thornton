@@ -1,6 +1,6 @@
 ---
 title: "Thornton Collection of Essays Now Out in Print and Online"
-feature: /assets/img/posts/Cover.jpeg
+feature: /assets/img/posts/Cover.jpg
 status: live
 authors:
   - cbeattie
